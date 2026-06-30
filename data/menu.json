@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "foodName": "Paket Ayam Goreng",
+    "price": "25.000",
+    "imgUrl": "https://loremflickr.com/400/300/fried+chicken"
+  },
+  {
+    "id": 2,
+    "foodName": "Paket Nasi Goreng",
+    "price": "20.000",
+    "imgUrl": "https://loremflickr.com/400/300/fried+rice"
+  },
+  {
+    "id": 3,
+    "foodName": "Paket Mie Ayam",
+    "price": "18.000",
+    "imgUrl": "https://loremflickr.com/400/300/chicken+noodles"
+  },
+  {
+    "id": 4,
+    "foodName": "Paket Soto Ayam",
+    "price": "22.000",
+    "imgUrl": "https://loremflickr.com/400/300/chicken+soup"
+  },
+  {
+    "id": 5,
+    "foodName": "Paket Gudeg",
+    "price": "25.000",
+    "imgUrl": "https://loremflickr.com/400/300/jackfruit"
+  },
+  {
+    "id": 6,
+    "foodName": "Paket Rendang",
+    "price": "35.000",
+    "imgUrl": "https://loremflickr.com/400/300/beef+rendang"
+  },
+  {
+    "id": 7,
+    "foodName": "Paket Nasi Padang",
+    "price": "30.000",
+    "imgUrl": "https://loremflickr.com/400/300/rice"
+  },
+  {
+    "id": 8,
+    "foodName": "Paket Bakso",
+    "price": "20.000",
+    "imgUrl": "https://loremflickr.com/400/300/meatball"
+  },
+  {
+    "id": 9,
+    "foodName": "Paket Sate Ayam",
+    "price": "28.000",
+    "imgUrl": "https://loremflickr.com/400/300/satay"
+  },
+  {
+    "id": 10,
+    "foodName": "Paket Nasi Kuning",
+    "price": "22.000",
+    "imgUrl": "https://loremflickr.com/400/300/yellow+rice"
+  },
+  {
+    "id": 11,
+    "foodName": "Paket Pecel Lele",
+    "price": "18.000",
+    "imgUrl": "https://loremflickr.com/400/300/catfish"
+  },
+  {
+    "id": 12,
+    "foodName": "Paket Ayam Penyet",
+    "price": "25.000",
+    "imgUrl": "https://loremflickr.com/400/300/fried+chicken"
+  },
+  {
+    "id": 13,
+    "foodName": "Paket Bebek Goreng",
+    "price": "28.000",
+    "imgUrl": "https://loremflickr.com/400/300/duck"
+  },
+  {
+    "id": 14,
+    "foodName": "Paket Capcay",
+    "price": "20.000",
+    "imgUrl": "https://loremflickr.com/400/300/vegetables"
+  },
+  {
+    "id": 15,
+    "foodName": "Paket Kwetiau",
+    "price": "22.000",
+    "imgUrl": "https://loremflickr.com/400/300/flat+noodles"
+  },
+  {
+    "id": 16,
+    "foodName": "Paket Bihun Goreng",
+    "price": "18.000",
+    "imgUrl": "https://loremflickr.com/400/300/vermicelli"
+  },
+  {
+    "id": 17,
+    "foodName": "Paket Nasi Uduk",
+    "price": "20.000",
+    "imgUrl": "https://loremflickr.com/400/300/rice"
+  },
+  {
+    "id": 18,
+    "foodName": "Paket Lontong Sayur",
+    "price": "22.000",
+    "imgUrl": "https://loremflickr.com/400/300/rice+vegetables"
+  },
+  {
+    "id": 19,
+    "foodName": "Paket Tempe Tahu",
+    "price": "15.000",
+    "imgUrl": "https://loremflickr.com/400/300/tofu"
+  },
+  {
+    "id": 20,
+    "foodName": "Paket Kerupuk",
+    "price": "10.000",
+    "imgUrl": "https://loremflickr.com/400/300/crackers"
+  }
+]
